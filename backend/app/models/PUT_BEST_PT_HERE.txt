@@ -1,0 +1,2 @@
+Copy the trained Kaggle YOLOv8 model file best.pt into this folder.
+Expected path: backend/models/best.pt
